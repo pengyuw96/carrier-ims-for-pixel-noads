@@ -1,4 +1,4 @@
-package io.github.vvb2060.ims.viewmodel
+package io.github.vvb2060.ims.viewmodel // Modified by pengyuw96 for Carrier IMS NoAds (2026-12-14).
 
 import android.app.Application
 import android.content.Context
@@ -1178,5 +1178,3 @@ class MainViewModel(private val application: Application) : AndroidViewModel(app
         return BootRestoreResult(attempted, success, failed)
     }
 }
-
-// Modified by pengyuw96 for Carrier IMS NoAds (2026-12-14).

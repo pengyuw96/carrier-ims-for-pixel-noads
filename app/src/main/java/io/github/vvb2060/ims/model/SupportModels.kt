@@ -1,4 +1,4 @@
-package io.github.vvb2060.ims.model
+package io.github.vvb2060.ims.model // Modified by pengyuw96 for Carrier IMS NoAds (2026-12-14).
 
 data class NetworkExitStatus(
     val ip: String,
@@ -74,5 +74,3 @@ object SupportRules {
         return if (digits.length == 1) digits.padStart(2, '0') else digits
     }
 }
-
-// Modified by pengyuw96 for Carrier IMS NoAds (2026-12-14).

@@ -1,4 +1,4 @@
-package io.github.vvb2060.ims.ui
+package io.github.vvb2060.ims.ui // Modified by pengyuw96 for Carrier IMS NoAds (2026-12-14).
 
 import android.app.StatusBarManager
 import android.content.ClipData
@@ -3004,5 +3004,3 @@ fun ShizukuUpdateDialog(dismissDialog: () -> Unit) {
         }
     )
 }
-
-// Modified by pengyuw96 for Carrier IMS NoAds (2026-12-14).

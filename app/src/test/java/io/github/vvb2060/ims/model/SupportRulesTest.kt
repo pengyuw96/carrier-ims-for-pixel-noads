@@ -1,4 +1,4 @@
-package io.github.vvb2060.ims.model
+package io.github.vvb2060.ims.model // Modified by pengyuw96 for Carrier IMS NoAds (2026-12-14).
 
 import kotlin.test.Test
 import kotlin.test.assertEquals
@@ -36,5 +36,3 @@ class SupportRulesTest {
         assertNotNull(SupportRules.validateApnDraft(invalid))
     }
 }
-
-// Modified by pengyuw96 for Carrier IMS NoAds (2026-12-14).
